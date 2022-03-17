@@ -4,4 +4,4 @@ Welcome to the ProyectoBDITE wiki!
 
 ![Alt text](https://m1.behance.net/rendition/modules/133161113/disp/b3368a682fc5ff891e41baad2731f4b6.gif) 
 
-## En Construccion !!!
+## En Construccion !!! {center}
